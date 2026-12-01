@@ -42,6 +42,4 @@ Full runs JavaScript on the device and previews HTML pages with embedded CSS. Py
 
 ## 下载 / Downloads
 
-- [Full 完整版 APK](https://github.com/Dione123X/PocketCode1/releases/download/v1.0.2/PocketCode-Full-v1.0.2.apk)
-- [Lite 轻量版 APK](https://github.com/Dione123X/PocketCode1/releases/download/v1.0.2/PocketCode-Lite-v1.0.2.apk)
-- [v1.0.2 发布页 / Release page](https://github.com/Dione123X/PocketCode1/releases/tag/v1.0.2)
+- [下载最新版 Full / Lite APK · Download the latest release](https://github.com/Dione123X/PocketCode1/releases/latest)
