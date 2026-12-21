@@ -9,8 +9,8 @@
 | [标准版 Full v1.0.4](https://github.com/Dione123X/PocketCode1/releases/download/v1.0.4/PocketCode-Full-v1.0.4.apk) | 7.0+ | JavaScript；Python 初次下载运行环境后可本机运行 / Python after initial runtime download | 可切换到云端 Python；C/C++ 配置、Java、Go、Rust、Kotlin 依赖所选云端服务 / Cloud compilation | 本地预览 / Local preview |
 | [轻量版 Lite v1.0.4](https://github.com/Dione123X/PocketCode1/releases/download/v1.0.4/PocketCode-Lite-v1.0.4.apk) | 7.0+ | 只编辑，不运行 / Edit only | 无需联网 / None | 仅编辑 / Edit only |
 | [学习版 Study v0.1.1](https://github.com/Dione123X/PocketCode1/releases/tag/study-v0.1.1) | 7.0+ | C、C++、Python、Java、JavaScript | 无需联网 / None | 仅编辑 / Edit only |
-| **现代语言版 Modern v0.1.4（待发布 / Pending）** | 8.0+ | Go、Rust、Kotlin K2¹ | 无需联网 / None | 仅编辑 / Edit only |
-| **全离线版 Offline v0.1.0（待发布 / Pending）** | 8.0+ | C、C++、Python、Java、Go、Rust、Kotlin K2¹、JavaScript | 无需联网 / None | 仅编辑 / Edit only |
+| [现代语言版 Modern v0.1.4](https://github.com/Dione123X/PocketCode1/releases/tag/modern-v0.1.4) | 8.0+ | Go、Rust、Kotlin K2¹ | 无需联网 / None | 仅编辑 / Edit only |
+| [全离线版 Offline v0.1.0](https://github.com/Dione123X/PocketCode1/releases/tag/offline-v0.1.0) | 8.0+ | C、C++、Python、Java、Go、Rust、Kotlin K2¹、JavaScript | 无需联网 / None | 仅编辑 / Edit only |
 
 ¹ Kotlin 使用 K2 在设备上编译，由受限的字节码解释器执行。适合基本控制台练习，不是完整 JVM 或 Gradle 环境。部分标准库可用，不支持自定义类、浮点运算或协程。
 
@@ -25,7 +25,7 @@
 
 - 标准版使用云端模式时，会把当前源码和标准输入发给所选服务。请勿提交密钥等敏感信息。
 - 学习、现代语言、全离线版内置表列运行环境，不申请互联网权限；面向单文件练习，不提供第三方依赖管理。Java 运行需 WebView 支持 WasmGC，Rust 运行需支持 Wasm JSPI。各版本可共存，工作区互不共享，换版本前请先导出代码。
-- 学习版已发布，APK、第三方声明及对应源码材料见发布页的 **Assets**。现代语言版和全离线版待发布。
+- 三个离线版均已发布。APK、校验文件、第三方声明及对应源码材料都在各自发布页的 **Assets**。
 
 ## English
 
